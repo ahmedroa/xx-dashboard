@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F5F4F2">
+  <title>لوحة xx</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23CF4A0E'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3Exx%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <!-- The page opens straight from the folder (file://): plain scripts, no modules, no fetch. -->
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview">
+        <span class="brand-mark">xx</span>
+        <span><span class="brand-word">لوحة xx</span><br><span class="brand-sub">تطبيق العميل + تطبيق العامل</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="أقسام اللوحة"></nav>
+      <div class="side-foot">
+        <p class="stamp" id="stamp" aria-live="polite"></p>
+        <button class="btn secondary sm" id="refresh" type="button">تحديث الأرقام</button>
+      </div>
+    </aside>
+    <div class="main">
+      <main class="page" id="page" tabindex="-1"><div class="loading">جاري بناء الأرقام…</div></main>
+    </div>
+  </div>
+  <dialog class="drawer" id="drawer" aria-label="التفاصيل"></dialog>
+  <dialog id="confirm" aria-label="تأكيد"></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <div id="tip" role="tooltip" hidden></div>
+
+  <!-- Data from the two apps (tool/refresh.sh rewrites these). -->
+  <script src="js/data/catalog.js"></script>
+  <script src="js/data/worker.js"></script>
+  <script src="js/data/apps.js"></script>
+  <script src="js/core/icons.js"></script>
+  <!-- Core. -->
+  <script src="js/core/format.js"></script>
+  <script src="js/core/labels.js"></script>
+  <script src="js/core/source.js"></script>
+  <script src="js/core/period.js"></script>
+  <script src="js/core/ui.js"></script>
+  <script src="js/core/charts.js"></script>
+  <script src="js/core/actions.js"></script>
+  <script src="js/core/metrics.js"></script>
+  <script src="js/views/details.js"></script>
+  <!-- Pages, in the order of the side bar. -->
+  <script src="js/views/overview.js"></script>
+  <script src="js/views/analytics.js"></script>
+  <script src="js/views/finance.js"></script>
+  <script src="js/views/orders.js"></script>
+  <script src="js/views/dispatch.js"></script>
+  <script src="js/views/workers.js"></script>
+  <script src="js/views/field.js"></script>
+  <script src="js/views/quotes.js"></script>
+  <script src="js/views/customers.js"></script>
+  <script src="js/views/reviews.js"></script>
+  <script src="js/views/support.js"></script>
+  <script src="js/views/catalog.js"></script>
+  <script src="js/views/providers.js"></script>
+  <script src="js/views/offers.js"></script>
+  <script src="js/views/packages.js"></script>
+  <script src="js/views/store.js"></script>
+  <script src="js/views/wallet.js"></script>
+  <script src="js/views/push.js"></script>
+  <script src="js/views/settings.js"></script>
+  <script src="js/views/apps.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
